@@ -31,71 +31,17 @@
     "name:afr_x_preferred":[
         "Sentraal distrik"
     ],
-    "name:ara_x_preferred":[
-        "\u0627\u0644\u0645\u0642\u0627\u0637\u0639\u0629 \u0627\u0644\u0645\u0631\u0643\u0632\u064a\u0629"
-    ],
-    "name:ast_x_preferred":[
-        "Distritu Central"
-    ],
-    "name:bel_x_preferred":[
-        "\u0426\u044d\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f \u0430\u043a\u0440\u0443\u0433\u0430"
-    ],
-    "name:ben_x_preferred":[
-        "\u09b8\u09c7\u09a8\u09cd\u099f\u09cd\u09b0\u09be\u09b2 \u099c\u09c7\u09b2\u09be"
-    ],
-    "name:bre_x_preferred":[
-        "Central"
-    ],
-    "name:bul_x_preferred":[
-        "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u043d\u0430 \u043e\u0431\u043b\u0430\u0441\u0442"
-    ],
-    "name:cat_x_preferred":[
-        "Districte Central"
-    ],
-    "name:ceb_x_preferred":[
-        "Central District"
-    ],
-    "name:dan_x_preferred":[
-        "Central District"
-    ],
     "name:deu_x_preferred":[
         "Zentral"
     ],
-    "name:deu_x_variant":[
-        "Central District"
-    ],
-    "name:ell_x_preferred":[
-        "\u039a\u03b5\u03bd\u03c4\u03c1\u03b9\u03ba\u03ae \u03a0\u03b5\u03c1\u03b9\u03c6\u03ad\u03c1\u03b5\u03b9\u03b1"
-    ],
     "name:eng_x_preferred":[
-        "Central"
-    ],
-    "name:eng_x_variant":[
-        "Central District"
-    ],
-    "name:epo_x_preferred":[
-        "Centra Distrikto"
-    ],
-    "name:eus_x_preferred":[
-        "Erdialdea"
+        "Sowa"
     ],
     "name:fas_x_preferred":[
         "\u0633\u0648\u0648\u0627"
     ],
     "name:fas_x_variant":[
         "\u0628\u062e\u0634 \u0645\u0631\u06a9\u0632\u06cc"
-    ],
-    "name:fin_x_preferred":[
-        "Central District"
-    ],
-    "name:fra_x_preferred":[
-        "District Central"
-    ],
-    "name:frr_x_preferred":[
-        "Central"
-    ],
-    "name:guj_x_preferred":[
-        "\u0ab8\u0ac7\u0aa8\u0acd\u0a9f\u0acd\u0ab0\u0ab2 \u0a9c\u0abf\u0ab2\u0acd\u0ab2\u0acb"
     ],
     "name:heb_x_preferred":[
         "\u05e1\u05d5\u05d5\u05d4"
@@ -106,108 +52,20 @@
     "name:hun_x_preferred":[
         "Sowa"
     ],
-    "name:hye_x_preferred":[
-        "\u053f\u0565\u0576\u057f\u0580\u0578\u0576\u0561\u056f\u0561\u0576 \u0577\u0580\u057b\u0561\u0576"
-    ],
-    "name:ind_x_preferred":[
-        "Distrik Central"
-    ],
-    "name:ita_x_preferred":[
-        "distretto Centrale"
-    ],
     "name:jpn_x_preferred":[
         "\u30bb\u30f3\u30c8\u30e9\u30eb"
-    ],
-    "name:jpn_x_variant":[
-        "\u30bb\u30f3\u30c8\u30e9\u30eb\u5730\u533a"
-    ],
-    "name:kan_x_preferred":[
-        "\u0c95\u0cc7\u0c82\u0ca6\u0ccd\u0cb0 \u0c9c\u0cbf\u0cb2\u0ccd\u0cb2\u0cc6"
-    ],
-    "name:kat_x_preferred":[
-        "\u10ea\u10d4\u10dc\u10e2\u10e0\u10d0\u10da\u10e3\u10e0\u10d8 \u10dd\u10da\u10e5\u10d8"
     ],
     "name:kor_x_preferred":[
         "\uc13c\ud2b8\ub7f4"
     ],
     "name:kor_x_variant":[
-        "\uc911\ubd80 \uad6c",
-        "\uc911\ubd80\uad6c"
-    ],
-    "name:lav_x_preferred":[
-        "Centr\u0101lais distrikts"
-    ],
-    "name:lit_x_preferred":[
-        "Centrinis rajonas"
-    ],
-    "name:mar_x_preferred":[
-        "\u092e\u0927\u094d\u092f\u0935\u0930\u094d\u0924\u0940 \u091c\u093f\u0932\u094d\u0939\u093e"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u0435\u043d \u043e\u043a\u0440\u0443\u0433"
-    ],
-    "name:msa_x_preferred":[
-        "Central District"
-    ],
-    "name:nan_x_preferred":[
-        "Tiong-p\u014d\u0358 Khu"
-    ],
-    "name:nld_x_preferred":[
-        "Central"
-    ],
-    "name:nob_x_preferred":[
-        "Central"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0635\u0648\u0628\u06c1 \u0633\u06cc\u0646\u0679\u0631\u0644"
-    ],
-    "name:pol_x_preferred":[
-        "Dystrykt Centralny"
-    ],
-    "name:por_x_preferred":[
-        "Central"
+        "\uc911\ubd80 \uad6c"
     ],
     "name:ron_x_preferred":[
         "Districtul Central"
     ],
-    "name:rus_x_preferred":[
-        "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u043e\u043a\u0440\u0443\u0433"
-    ],
-    "name:sin_x_preferred":[
-        "\u0db8\u0db0\u0dca\u200d\u0dba\u0db8 \u0daf\u0dd2\u0dc3\u0dca\u0dad\u0dca\u200d\u0dbb\u0dd2\u0d9a\u0dca\u0d9a\u0dba"
-    ],
-    "name:spa_x_preferred":[
-        "Distrito Central"
-    ],
-    "name:swe_x_preferred":[
-        "Central"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b9a\u0bc6\u0ba9\u0bcd\u0b9f\u0bcd\u0bb0\u0bb2\u0bcd \u0bae\u0bbe\u0bb5\u0b9f\u0bcd\u0b9f\u0bae\u0bcd"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c38\u0c46\u0c02\u0c1f\u0c4d\u0c30\u0c32\u0c4d \u0c1c\u0c3f\u0c32\u0c4d\u0c32\u0c3e"
-    ],
     "name:tha_x_preferred":[
         "\u0e40\u0e0b\u0e47\u0e19\u0e17\u0e23\u0e31\u0e25 \u0e14\u0e34\u0e2a\u0e17\u0e23\u0e34\u0e04"
-    ],
-    "name:tsn_x_preferred":[
-        "Kgaolo ya Legare"
-    ],
-    "name:tur_x_preferred":[
-        "Merkez B\u00f6lgesi"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u0438\u0439 \u043e\u043a\u0440\u0443\u0433"
-    ],
-    "name:urd_x_preferred":[
-        "\u0648\u0633\u0637\u06cc \u0636\u0644\u0639"
-    ],
-    "name:vie_x_preferred":[
-        "Qu\u1eadn Mi\u1ec1n Trung"
-    ],
-    "name:wuu_x_preferred":[
-        "\u4e2d\u90e8\u533a"
     ],
     "name:zho_cn_x_preferred":[
         "\u7d22\u74e6"
@@ -217,12 +75,6 @@
     ],
     "name:zho_x_preferred":[
         "\u4e2d\u90e8"
-    ],
-    "name:zho_x_variant":[
-        "\u4e2d\u90e8\u5340"
-    ],
-    "name:zul_x_preferred":[
-        "Central District"
     ],
     "qs:a0":"Botswana",
     "qs:a0_lc":"BW",
@@ -265,7 +117,7 @@
         "hasc:id":"BW.ST",
         "iso:code":"BW-ST",
         "iso:id":"BW-ST",
-        "wd:id":"Q57525"
+        "wd:id":"Q141310"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"BW",
@@ -286,7 +138,7 @@
         "eng",
         "tsn"
     ],
-    "wof:lastmodified":1695884802,
+    "wof:lastmodified":1796118347,
     "wof:name":"Sowa",
     "wof:parent_id":85632235,
     "wof:placetype":"region",
